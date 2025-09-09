@@ -1,0 +1,30 @@
+[
+  {
+    "model": "intuneapi.mediatype",
+    "pk": 1,
+    "fields": {
+      "name": "Music"
+    }
+  },
+  {
+    "model": "intuneapi.mediatype",
+    "pk": 2,
+    "fields": {
+      "name": "Podcast"
+    }
+  },
+  {
+    "model": "intuneapi.mediatype",
+    "pk": 3,
+    "fields": {
+      "name": "Movie"
+    }
+  },
+  {
+    "model": "intuneapi.mediatype",
+    "pk": 4,
+    "fields": {
+      "name": "Show"
+    }
+  }
+]

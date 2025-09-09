@@ -1,0 +1,25 @@
+[
+  {
+    "model": "intuneapi.user",
+    "pk": 1,
+    "fields": {
+      "first_name": "Frank",
+      "last_name": "Ocean",
+      "username": "frankpotato",
+      "date_joined": "2025-08-08",
+      "uid": "franksid16"
+    }
+  },
+
+  {
+    "model": "intuneapi.user",
+    "pk": 2,
+    "fields": {
+      "first_name": "Jas",
+      "last_name": "Min",
+      "username": "essenceofjas",
+      "date_joined": "2025-02-02",
+      "uid": "keepitjazzy"
+    }
+  }
+]

@@ -1,0 +1,155 @@
+[
+  {
+    "model": "intuneapi.media",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "title": "Chanel",
+      "type": 1,
+      "creator" : "Frank Ocean",
+      "description": "A smooth and soulful track from Frank Ocean's album 'Blonde', perfect for a chill vibe.",
+      "link_url": "https://example.com/chanel",
+      "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/7/7c/Frank_Ocean_Chanel_Cover.jpg",
+      "source": "Spotify",
+      "created_at": "2017-03-17"
+    }
+  },
+
+  {
+    "model": "intuneapi.media",
+    "pk": 2,
+    "fields": {
+      "user": 1,
+      "title": "New Girl",
+      "type": 4,
+      "creator" : "Liz Meriwether",
+      "description": "New Girl is a quirky sitcom about Jess, an offbeat teacher who moves into a Los Angeles loft with three single guys—Nick, Schmidt, and Winston—after a bad breakup. The show follows their friendships, love lives, and comedic misadventures as they navigate adulthood together",
+      "link_url": "https://www.imdb.com/title/tt1826940/",
+      "thumbnail_url": "https://thecentraltrend.com/wp-content/uploads/2017/01/New-Girl.jpg",
+      "source": "Hulu",
+      "created_at": "2011-09-20"
+    }
+  },
+
+  {
+    "model": "intuneapi.media",
+    "pk": 3,
+    "fields": {
+      "user": 2,
+      "title": "IMO",
+      "type": 2,
+      "creator" : "Michelle Obama",
+      "description": "Every week, Michelle Obama and Craig Robinson will be joined by a special guest to answer YOUR real questions about life and the everyday challenges you are facing. New episodes will be out on Wednesdays!",
+      "link_url": "https://www.youtube.com/playlist?list=PL2wU-5VFkxvtgjdrTy9j0g2HmVRNaF4W1",
+      "thumbnail_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGs-acNoNrqT0xWpqzEir2Mv7tG73NWgiKqA&s",
+      "source": "Youtube",
+      "created_at": "2025-03-12"
+    }
+  },
+
+  {
+    "model": "intuneapi.media",
+    "pk": 4,
+    "fields": {
+      "user": 1,
+      "title": "The Notebook",
+      "type": 3,
+      "creator" : "Nicholas Sparks",
+      "description": "Romantic drama about a young couple, Noah and Allie, who fall deeply in love in the 1940s but are separated by social class and circumstance. Years later, their enduring love story is retold through the memories of an elderly man reading to a woman in a nursing home.",
+      "link_url": "https://www.imdb.com/title/tt0332280/",
+      "thumbnail_url": "https://m.media-amazon.com/images/M/MV5BNTYxMDliN2QtNTMwNC00ODU3LWFhODgtMWFhODQ0Mzc0NGE0XkEyXkFqcGc@._V1_.jpg",
+      "source": "Netflix",
+      "created_at": "2004-06-25"
+    }
+  },
+    {
+      "model": "intuneapi.media",
+      "pk": 5,
+      "fields": {
+        "user": 2,
+        "title": "Good Days",
+        "type": 1,
+        "creator": "SZA",
+        "description": "A dreamy and introspective track with smooth vocals and mellow production, perfect for self-reflection and relaxation.",
+        "link_url": "https://example.com/good-days",
+        "thumbnail_url": "https://albumart.publicradio.org/mb/16/1646286a-d0ad-4288-bfab-34b0fb7b22c1_69f4.jpg",
+        "source": "Spotify",
+        "created_at": "2020-12-25"
+      }
+    },
+    {
+      "model": "intuneapi.media",
+      "pk": 6,
+      "fields": {
+        "user": 1,
+        "title": "Interstellar",
+        "type": 3,
+        "creator": "Christopher Nolan",
+        "description": "Epic sci-fi adventure following a group of astronauts who travel through a wormhole to find a new habitable planet for humanity.",
+        "link_url": "https://www.imdb.com/title/tt0816692/",
+        "thumbnail_url": "https://media.themoviedb.org/t/p/w220_and_h330_face/w09DcbYm6YWno1H3OgCxUuNp2QL.jpg",
+        "source": "HBO Max",
+        "created_at": "2014-11-07"
+      }
+    },
+    {
+      "model": "intuneapi.media",
+      "pk": 7,
+      "fields": {
+        "user": 3,
+        "title": "The Daily",
+        "type": 2,
+        "creator": "The New York Times",
+        "description": "A news podcast that offers deep dives into major stories of the day with clarity and context, hosted by Michael Barbaro.",
+        "link_url": "https://www.nytimes.com/column/the-daily",
+        "thumbnail_url": "https://www.capradio.org/media/12250973/thedailylogo-p.jpg",
+        "source": "Apple Podcasts",
+        "created_at": "2017-02-01"
+      }
+    },
+    {
+      "model": "intuneapi.media",
+      "pk": 8,
+      "fields": {
+        "user": 2,
+        "title": "Euphoria",
+        "type": 4,
+        "creator": "Sam Levinson",
+        "description": "A gritty teen drama that follows Rue and her peers as they navigate addiction, identity, love, and friendship in high school.",
+        "link_url": "https://www.hbo.com/euphoria",
+        "thumbnail_url": "https://posterhubstudio.com/cdn/shop/files/EUPHORIA.jpg?v=1753104783",
+        "source": "HBO",
+        "created_at": "2019-06-16"
+      }
+    },
+    {
+      "model": "intuneapi.media",
+      "pk": 9,
+      "fields": {
+        "user": 1,
+        "title": "Bohemian Rhapsody",
+        "type": 1,
+        "creator": "Queen",
+        "description": "An iconic rock ballad blending multiple styles, capturing both melancholy and power, one of Queen's most famous tracks.",
+        "link_url": "https://example.com/bohemian-rhapsody",
+        "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/9/9f/Bohemian_Rhapsody.png",
+        "source": "Spotify",
+        "created_at": "1975-10-31"
+      }
+    },
+    {
+      "model": "intuneapi.media",
+      "pk": 10,
+      "fields": {
+        "user": 3,
+        "title": "Her",
+        "type": 3,
+        "creator": "Spike Jonze",
+        "description": "Romantic sci-fi drama about a lonely writer who develops a deep relationship with an advanced AI operating system.",
+        "link_url": "https://www.imdb.com/title/tt1798709/",
+        "thumbnail_url": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p9991186_p_v8_ag.jpg",
+        "source": "Prime Video",
+        "created_at": "2013-12-18"
+      }
+    }
+  ]

@@ -1,0 +1,46 @@
+[
+  {
+    "model": "intuneapi.mood",
+    "pk": 1,
+    "fields": {
+      "name": "chill"
+    }
+  },
+  {
+    "model": "intuneapi.mood",
+    "pk": 2,
+    "fields": {
+      "name": "nostalgic"
+    }
+  },
+  {
+    "model": "intuneapi.mood",
+    "pk": 3,
+    "fields": {
+      "name": "romantic"
+    }
+  },
+
+  {
+    "model": "intuneapi.mood",
+    "pk": 4,
+    "fields": {
+      "name": "hype"
+    }
+  },
+{
+    "model": "intuneapi.mood",
+    "pk": 5,
+    "fields": {
+      "name": "focus"
+    }
+  },
+  {
+    "model": "intuneapi.mood",
+    "pk": 6,
+    "fields": {
+      "name": "melancholy"
+    }
+  }
+
+]
