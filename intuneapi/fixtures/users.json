@@ -21,5 +21,28 @@
       "date_joined": "2025-02-02",
       "uid": "keepitjazzy"
     }
+  },
+
+  {
+    "model": "intuneapi.user",
+    "pk": 3,
+    "fields": {
+      "first_name": "Maya",
+      "last_name": "Chen",
+      "username": "vintagevibez",
+      "date_joined": "2024-11-15",
+      "uid": "mayamusic88"
+    }
+  },
+  {
+    "model": "intuneapi.user",
+    "pk": 4,
+    "fields": {
+      "first_name": "Jordan",
+      "last_name": "Rivers",
+      "username": "podcastjunkie",
+      "date_joined": "2024-09-03",
+      "uid": "jordanflows"
+    }
   }
 ]

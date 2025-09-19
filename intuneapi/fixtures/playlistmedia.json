@@ -1,0 +1,130 @@
+[
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 1,
+    "fields": {
+      "playlist": 1,
+      "media": 1,
+      "position": 0
+    }
+  },
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 2,
+    "fields": {
+      "playlist": 1,
+      "media": 4,
+      "position": 1
+    }
+  },
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 3,
+    "fields": {
+      "playlist": 1,
+      "media": 6,
+      "position": 2
+    }
+  },
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 4,
+    "fields": {
+      "playlist": 2,
+      "media": 2,
+      "position": 0
+    }
+  },
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 5,
+    "fields": {
+      "playlist": 2,
+      "media": 5,
+      "position": 1
+    }
+  },
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 6,
+    "fields": {
+      "playlist": 2,
+      "media": 8,
+      "position": 2
+    }
+  },
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 7,
+    "fields": {
+      "playlist": 3,
+      "media": 9,
+      "position": 0 }
+  },
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 8,
+    "fields": {
+       "playlist": 3,
+       "media": 11,
+       "position": 1 }
+  },
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 9,
+    "fields": {
+      "playlist": 3,
+      "media": 13,
+      "position": 2 }
+  },
+
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 10,
+    "fields": {
+      "playlist": 4,
+      "media": 3,
+      "position": 0 }
+  },
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 11,
+    "fields": {
+      "playlist": 4,
+      "media": 7,
+      "position": 1 }
+  },
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 12,
+    "fields": {
+      "playlist": 4,
+       "media": 19,
+       "position": 2 }
+  },
+
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 13,
+    "fields": {
+      "playlist": 5,
+       "media": 4,
+       "position": 0 }
+  },
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 14,
+    "fields": {
+      "playlist": 5,
+      "media": 6,
+      "position": 1 }
+  },
+  {
+    "model": "intuneapi.playlistmedia",
+    "pk": 15,
+    "fields": {
+      "playlist": 5,
+       "media": 10,
+       "position": 2 }
+  }
+]
