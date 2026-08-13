@@ -1,0 +1,75 @@
+[
+  {
+    "model": "intuneapi.playlist",
+    "pk": 1,
+    "fields": {
+      "user": 1,
+      "name": "Chill Vibes",
+      "description": "A playlist for relaxing and unwinding.",
+      "moods": [1, 2],
+      "favorites": [],
+      "is_public": true,
+      "created_at": "2025-09-12",
+      "updated_at": "2025-09-12"
+
+    }
+  },
+  {
+    "model": "intuneapi.playlist",
+    "pk": 2,
+    "fields": {
+      "user": 2,
+      "name": "Hype & Focus",
+      "description": "Perfect tracks for motivation and concentration.",
+      "moods": [4, 5],
+      "favorites": [],
+      "is_public": true,
+      "created_at": "2025-09-12",
+      "updated_at": "2025-09-12"
+    }
+  },
+
+    {
+      "model": "intuneapi.playlist",
+      "pk": 3,
+      "fields": {
+        "user": 3,
+        "name": "Throwback Jams",
+        "description": "Songs that take you back to simpler times.",
+        "moods": [2, 6],
+        "favorites": [],
+        "is_public": true,
+        "created_at": "2025-09-13",
+        "updated_at": "2025-09-13"
+      }
+    },
+    {
+      "model": "intuneapi.playlist",
+      "pk": 4,
+      "fields": {
+        "user": 4,
+        "name": "Podcast Power Hour",
+        "description": "Engaging podcasts for knowledge and laughs.",
+        "moods": [5, 4],
+        "favorites": [],
+        "is_public": true,
+        "created_at": "2025-09-13",
+        "updated_at": "2025-09-13"
+      }
+    },
+    {
+      "model": "intuneapi.playlist",
+      "pk": 5,
+      "fields": {
+        "user": 1,
+        "name": "Movie Night Picks",
+        "description": "Best movies for a chill night in.",
+        "moods": [3, 6],
+        "favorites": [],
+        "is_public": true,
+        "created_at": "2025-09-13",
+        "updated_at": "2025-09-13"
+      }
+    }
+
+]
